@@ -1,0 +1,6 @@
+sequence_id,length,gc_content,description,sample_id,variant,country,collection_date,patient_age,patient_status
+Wuhan-Hu-1/2019|Reference|MN908947.3,280,45.0,Wuhan-Hu-1/2019|Reference|MN908947.3,,,,,,
+Sample1|Alpha|UK|2021-01-15,280,45.36,Sample1|Alpha|UK|2021-01-15,,,,,,
+Sample2|Delta|India|2021-04-20,280,45.0,Sample2|Delta|India|2021-04-20,,,,,,
+Sample3|Omicron|South,280,45.0,Sample3|Omicron|South Africa|2021-11-20,,,,,,
+Sample4|Delta|USA|2021-06-10,280,45.36,Sample4|Delta|USA|2021-06-10,,,,,,

@@ -1,0 +1,5 @@
+sample_id,variant,country,collection_date,patient_age,patient_status
+Sample1,Alpha,UK,2021-01-15,45,recovered
+Sample2,Delta,India,2021-04-20,32,severe
+Sample3,Omicron,South Africa,2021-11-20,28,mild
+Sample4,Delta,USA,2021-06-10,61,deceased
